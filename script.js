@@ -66,42 +66,58 @@ function showYesResponse() {
 
 // Handle "No" response with moving button
 let noClickCount = 0;
-function handleNo() {
-    noClickCount++;
-    const btnNo = document.getElementById('btnNo');
 
-    if (noClickCount === 1) {
-        btnNo.innerHTML = '<span>Chắc chưa? 🥺</span>';
-        moveButton(btnNo);
-    } else if (noClickCount === 2) {
-        btnNo.innerHTML = '<span>Em chắc không? 😢</span>';
-        moveButton(btnNo);
-    } else if (noClickCount === 3) {
-        btnNo.innerHTML = '<span>Anh buồn lắm... 😭</span>';
-        moveButton(btnNo);
-    } else {
-        // Show sad section
-        document.querySelector('.question-section').classList.remove('active');
-        document.querySelector('.sad-section').classList.add('active');
-    }
+// Handle "No" response - Button runs away!
+function handleNo() {
+    // Button will never be clicked, it runs away!
+    moveButtonAway();
 }
 
-// Move button randomly
-function moveButton(button) {
-    const container = button.parentElement;
+// Move button away when hover or click
+function moveButtonAway() {
+    const btnNo = document.getElementById('btnNo');
+    const container = btnNo.closest('.answer-buttons');
+    
+    if (!container) return;
+    
+    // Get container and button dimensions
     const containerRect = container.getBoundingClientRect();
-    const buttonRect = button.getBoundingClientRect();
-
-    const maxX = containerRect.width - buttonRect.width;
-    const maxY = containerRect.height - buttonRect.height;
-
-    const randomX = Math.random() * maxX;
-    const randomY = Math.random() * maxY;
-
-    button.style.position = 'absolute';
-    button.style.left = randomX + 'px';
-    button.style.top = randomY + 'px';
-    button.style.transition = 'all 0.3s ease';
+    const buttonRect = btnNo.getBoundingClientRect();
+    
+    // Calculate available space
+    const maxX = containerRect.width - buttonRect.width - 20;
+    const maxY = containerRect.height - buttonRect.height - 20;
+    
+    // Generate random position (far from current position)
+    let randomX, randomY;
+    do {
+        randomX = Math.random() * maxX;
+        randomY = Math.random() * maxY;
+    } while (
+        Math.abs(randomX - (buttonRect.left - containerRect.left)) < 100 &&
+        Math.abs(randomY - (buttonRect.top - containerRect.top)) < 50
+    );
+    
+    // Apply position
+    btnNo.style.position = 'absolute';
+    btnNo.style.left = randomX + 'px';
+    btnNo.style.top = randomY + 'px';
+    btnNo.style.transition = 'all 0.3s ease';
+    
+    // Change text randomly to make it funnier
+    const texts = [
+        'Chắc chưa? 🥺',
+        'Em chắc không? 😢',
+        'Anh buồn lắm... 😭',
+        'Đừng giận nữa mà 🥹',
+        'Tha thứ cho anh đi 😔',
+        'Em ơi... 💔'
+    ];
+    
+    noClickCount++;
+    if (noClickCount <= texts.length) {
+        btnNo.innerHTML = `<span>${texts[noClickCount - 1]}</span>`;
+    }
 }
 
 // Back to question from sad section
@@ -325,6 +341,20 @@ document.addEventListener('DOMContentLoaded', function () {
             this.style.transform = '';
         });
     });
+    
+    // Make "No" button run away on hover
+    const btnNo = document.getElementById('btnNo');
+    if (btnNo) {
+        // Run away on hover (desktop)
+        btnNo.addEventListener('mouseenter', moveButtonAway);
+        
+        // Run away on touch start (mobile) - prevent default touch behavior
+        btnNo.addEventListener('touchstart', function(e) {
+            e.preventDefault();
+            e.stopPropagation();
+            moveButtonAway();
+        }, { passive: false });
+    }
 });
 
 // Spin Wheel Functionality
