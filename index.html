@@ -1,0 +1,316 @@
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Em Ơi, Anh Xin Lỗi... 💔</title>
+    <link rel="stylesheet" href="style.css">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Pacifico&family=Quicksand:wght@300;400;500;600;700&family=Dancing+Script:wght@400;600;700&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+    <!-- Floating Hearts Background -->
+    <div class="hearts-background">
+        <div class="heart-float"></div>
+        <div class="heart-float"></div>
+        <div class="heart-float"></div>
+        <div class="heart-float"></div>
+        <div class="heart-float"></div>
+        <div class="heart-float"></div>
+        <div class="heart-float"></div>
+        <div class="heart-float"></div>
+    </div>
+
+    <!-- Main Container -->
+    <div class="container">
+
+        <!-- Section 1: Opening -->
+        <section class="section opening-section active">
+            <div class="content-wrapper">
+                <div class="sad-emoji">😔</div>
+                <h1 class="main-title">Em Bé Cưng Iu...</h1>
+                <p class="subtitle">Xin chào em bé cưng iu của anh</p>
+                <p class="subtitle">Anh có điều muốn nói với em</p>
+                <button class="btn-primary" onclick="nextSection()">
+                    <span>Đọc tiếp</span>
+                    <span class="btn-icon">💌</span>
+                </button>
+            </div>
+        </section>
+
+        <!-- Section 2: Apology -->
+        <section class="section apology-section">
+            <div class="content-wrapper">
+                <div class="apology-icon">💔</div>
+                <h2 class="section-title">Anh Xin Lỗi Em Bé</h2>
+                <div class="apology-text">
+                    <p class="text-line">Anh xin lỗi vì đã làm cục vàng ngoan iu của anh bùn nha</p>
+                    <p class="text-line">Em bé bùn là anh cũm bùn nhắm</p>
+                    <p class="text-line">Anh xin lỗi em bé của anh nhìu nha</p>
+                </div>
+                <div class="tear-animation">
+                    <div class="tear"></div>
+                    <div class="tear"></div>
+                    <div class="tear"></div>
+                </div>
+                <button class="btn-primary" onclick="nextSection()">
+                    <span>Tiếp tục</span>
+                    <span class="btn-icon">👉</span>
+                </button>
+            </div>
+        </section>
+
+        <!-- Section 3: Reasons -->
+        <section class="section reasons-section">
+            <div class="content-wrapper">
+                <h2 class="section-title">Anh Nghĩ Nguyên Nhân Là...</h2>
+                <div class="reasons-list">
+                    <div class="reason-item">
+                        <div class="reason-icon">😢</div>
+                        <p>Có thể là anh dạo gần đây hong nhiệt tình làm bé bùn</p>
+                    </div>
+                    <div class="reason-item">
+                        <div class="reason-icon">💭</div>
+                        <p>Hoặc là em bé bùn về tình trạng của anh hiện tại</p>
+                    </div>
+                    <div class="reason-item">
+                        <div class="reason-icon">🏠</div>
+                        <p>Hoặc là do anh đã hong rủ em bé iu của anh i chơi</p>
+                    </div>
+                    <div class="reason-item">
+                        <div class="reason-icon">😔</div>
+                        <p>Để em bé của anh ở nhà bùn</p>
+                    </div>
+                </div>
+                <button class="btn-primary" onclick="nextSection()">
+                    <span>Đọc tiếp</span>
+                    <span class="btn-icon">💕</span>
+                </button>
+            </div>
+        </section>
+
+        <!-- Section 4: Promise -->
+        <section class="section promise-section">
+            <div class="content-wrapper">
+                <div class="promise-icon">🤝</div>
+                <h2 class="section-title">Anh Hứa Với Em Bé</h2>
+                <div class="apology-text" style="margin: 20px 0;">
+                    <p class="text-line">Anh thật sự lun cố gắng để em bé ở bên anh sẽ luôn được vui vẻ</p>
+                    <p class="text-line">Anh chỉ muốn thấy nụ cười hạnh phúc xinh đẹp của em bé hui ạ</p>
+                </div>
+                <div class="promise-cards">
+                    <div class="promise-card">
+                        <div class="card-icon">✨</div>
+                        <p>Anh sẽ cố gắng trở nên tốt đẹp hơn</p>
+                    </div>
+                    <div class="promise-card">
+                        <div class="card-icon">😊</div>
+                        <p>Hong làm bé iu bùn nữa âu</p>
+                    </div>
+                    <div class="promise-card">
+                        <div class="card-icon">💪</div>
+                        <p>Anh sẽ nhiệt tình hơn</p>
+                    </div>
+                    <div class="promise-card">
+                        <div class="card-icon">🎮</div>
+                        <p>Sẽ rủ em bé i chơi nhiều hơn</p>
+                    </div>
+                </div>
+                <button class="btn-primary" onclick="nextSection()">
+                    <span>Tiếp tục</span>
+                    <span class="btn-icon">👉</span>
+                </button>
+            </div>
+        </section>
+
+        <!-- Section 5: Love Message -->
+        <section class="section love-section">
+            <div class="content-wrapper">
+                <div class="love-icon">💖</div>
+                <h2 class="section-title">Em Bé Biết Hong?</h2>
+                <div class="love-messages">
+                    <div class="love-message">
+                        <span class="message-icon">💝</span>
+                        <p>Anh thương em bé iu nhìu lắm</p>
+                    </div>
+                    <div class="love-message">
+                        <span class="message-icon">🎮</span>
+                        <p>Anh thích chơi với em nhất, thích trò chuyện cùng em nhất ạ</p>
+                    </div>
+                    <div class="love-message">
+                        <span class="message-icon">😢</span>
+                        <p>Hỏng có bé iu chơi anh bùn nhắmmm</p>
+                    </div>
+                    <div class="love-message">
+                        <span class="message-icon">🌟</span>
+                        <p>Anh có mũi em bé iu dấu hui</p>
+                    </div>
+                </div>
+                <button class="btn-primary" onclick="nextSection()">
+                    <span>Đọc tiếp</span>
+                    <span class="btn-icon">💌</span>
+                </button>
+            </div>
+        </section>
+
+        <!-- Section 6: Question -->
+        <section class="section question-section">
+            <div class="content-wrapper">
+                <div class="question-icon">🥺</div>
+                <h2 class="section-title">Em Bé Ơi...</h2>
+                <div class="apology-text" style="margin: 20px 0;">
+                    <p class="text-line">Dạo này em bé bít ó tình trạng công việc của anh hong tốt</p>
+                    <p class="text-line">Nên tinh thần anh cũm gầu nhắm</p>
+                    <p class="text-line">Có thể lúc đó anh đã vô tình mang lại năng lượng tiêu cực cho cục vàng iu anh
+                        ùi</p>
+                </div>
+                <p class="question-text">Em bé iu đừng giận anh nữa nhoa? 🥺</p>
+                <div class="answer-buttons">
+                    <button class="btn-answer btn-yes" onclick="showYesResponse()">
+                        <span>Hong giận nữa đâu ❤️</span>
+                    </button>
+                    <button class="btn-answer btn-no" id="btnNo" onclick="handleNo()">
+                        <span>Còn giận 😔</span>
+                    </button>
+                </div>
+                <p class="hint-text">Nhấn vào câu trả lời của em bé nhé 👆</p>
+            </div>
+        </section>
+
+        <!-- Section 7: Thank You (Yes Response) -->
+        <section class="section thankyou-section">
+            <div class="content-wrapper">
+                <div class="celebration">
+                    <div class="celebration-emoji">🎉</div>
+                    <div class="celebration-emoji">💕</div>
+                    <div class="celebration-emoji">✨</div>
+                </div>
+                <h2 class="section-title">Cảm Ơn Em Bé! 🥰</h2>
+                <div class="thankyou-message">
+                    <p class="big-text">Anh thương em bé iu nhìu lắm!</p>
+                    <p class="sweet-text">Anh hứa sẽ hong làm cục vàng ngoan bùn nữa</p>
+                    <p class="sweet-text">Anh sẽ rủ em bé i chơi nhiều hơn nha</p>
+                    <p class="sweet-text">Anh chỉ muốn thấy nụ cười xinh đẹp của em bé hui ạ</p>
+                </div>
+                <div class="final-hearts">
+                    <span class="final-heart">💖</span>
+                    <span class="final-heart">💝</span>
+                    <span class="final-heart">💗</span>
+                    <span class="final-heart">💓</span>
+                    <span class="final-heart">💕</span>
+                </div>
+                <button class="btn-primary" onclick="goToSpinWheel()">
+                    <span>Chọn món ăn nha 🍜</span>
+                    <span class="btn-icon">→</span>
+                </button>
+            </div>
+        </section>
+
+        <!-- Section 8: Sad Response (No Response) -->
+        <section class="section sad-section">
+            <div class="content-wrapper">
+                <div class="sad-icon">😭</div>
+                <h2 class="section-title">Anh Hiểu...</h2>
+                <div class="sad-message">
+                    <p>Anh biết em bé còn bùn</p>
+                    <p>Anh sẽ đợi em bé</p>
+                    <p>Anh sẽ cố gắng hơn nữa</p>
+                    <p>Anh sẽ làm cho em bé vui trở lại</p>
+                    <p class="highlight-text">Vì anh thương em bé iu nhìu lắm ❤️</p>
+                </div>
+                <div style="display: flex; gap: 10px; flex-wrap: wrap; justify-content: center; margin-top: 20px;">
+                    <button class="btn-primary" onclick="backToQuestion()">
+                        <span>Quay lại</span>
+                        <span class="btn-icon">↩️</span>
+                    </button>
+                    <button class="btn-primary" onclick="goToSpinWheel()">
+                        <span>Chọn món ăn 🍜</span>
+                    </button>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section 9: Spin Wheel -->
+        <section class="section spinwheel-section">
+            <div class="content-wrapper">
+                <div class="spin-header">
+                    <h2 class="section-title">Anh Sẽ Nấu Gì Cho Em? 👨‍🍳</h2>
+                    <p class="subtitle">Quay để chọn 2 món ăn nha em bé!</p>
+                </div>
+
+                <!-- Spin Wheel Canvas -->
+                <div class="wheel-container">
+                    <canvas id="wheelCanvas" width="400" height="400"></canvas>
+                    <div class="wheel-pointer">▼</div>
+                </div>
+
+                <!-- Spin Button -->
+                <button class="btn-spin" id="spinBtn" onclick="spinWheel()">
+                    <span>QUAY NGAY! 🎰</span>
+                </button>
+
+                <!-- Spin Counter -->
+                <div class="spin-info">
+                    <p class="spin-count">Còn <span id="spinCount">2</span> lượt quay</p>
+                </div>
+
+                <!-- Add Custom Dish -->
+                <div class="add-dish-section">
+                    <h3>Thêm món mới vào vòng quay:</h3>
+                    <div class="add-dish-form">
+                        <input type="text" id="newDishInput" placeholder="Nhập tên món ăn..." maxlength="30">
+                        <button class="btn-add" onclick="addNewDish()">
+                            <span>Thêm 🍽️</span>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Selected Dishes -->
+                <div class="selected-dishes" id="selectedDishes">
+                    <h3>Món đã chọn:</h3>
+                    <div class="dishes-list" id="dishesList"></div>
+                </div>
+
+                <!-- Email Status -->
+                <div class="email-status" id="emailStatus" style="display: none;">
+                    <div class="status-message">
+                        <span class="status-icon">📧</span>
+                        <p class="status-text">Đang gửi kết quả...</p>
+                    </div>
+                </div>
+
+                <!-- Action Buttons -->
+                <div class="wheel-actions">
+                    <button class="btn-primary" onclick="restartJourney()">
+                        <span>Đọc lại từ đầu</span>
+                        <span class="btn-icon">🔄</span>
+                    </button>
+                </div>
+            </div>
+        </section>
+
+        <!-- Progress Indicator -->
+        <div class="progress-dots">
+            <span class="dot active"></span>
+            <span class="dot"></span>
+            <span class="dot"></span>
+            <span class="dot"></span>
+            <span class="dot"></span>
+            <span class="dot"></span>
+        </div>
+
+    </div>
+
+    <!-- Floating Action Button -->
+    <button class="fab" onclick="toggleMusic()">
+        <span id="musicIcon">🎵</span>
+    </button>
+
+    <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/@emailjs/browser@3/dist/email.min.js"></script>
+    <script src="script.js"></script>
+</body>
+
+</html>
